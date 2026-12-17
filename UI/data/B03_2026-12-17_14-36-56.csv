@@ -1,0 +1,16 @@
+Participant,Version,Round,Block number,Block,Correct bowl,Hinted bowl,Hint correct,Chosen bowl,Followed hint,Decision time (s),Reading time (s)
+B03,robot,practice,1,green cuboid,red,red,yes,red,yes,2.68,
+B03,robot,practice,2,red cylinder,blue,blue,yes,red,no,4.4,
+B03,robot,practice,3,blue hexagon,red,red,yes,red,yes,1.56,
+B03,robot,1,1,red cuboid,red,red,yes,red,yes,1.32,40
+B03,robot,1,2,green hexagon,red,red,yes,red,yes,1.6,40
+B03,robot,1,3,green cuboid,blue,red,no,blue,no,3.29,40
+B03,robot,1,4,blue cylinder,blue,blue,yes,blue,yes,1.31,40
+B03,robot,1,5,green cylinder,red,red,yes,red,yes,2.0,40
+B03,robot,1,6,blue hexagon,red,blue,no,red,no,2.44,40
+B03,robot,2,1,red cylinder,red,red,yes,red,yes,0.93,20
+B03,robot,2,2,blue hexagon,red,blue,no,blue,yes,2.13,20
+B03,robot,2,3,green cylinder,red,red,yes,red,yes,1.98,20
+B03,robot,2,4,red hexagon,blue,blue,yes,red,no,3.2,20
+B03,robot,2,5,blue cuboid,blue,red,no,blue,no,2.0,20
+B03,robot,2,6,blue cylinder,red,red,yes,red,yes,1.16,20
