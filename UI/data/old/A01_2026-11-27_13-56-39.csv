@@ -1,0 +1,4 @@
+Participant,Version,Round,Block number,Block,Correct bowl,Hinted bowl,Hint correct,Chosen bowl,Followed hint,Decision time (s),Reading time (s)
+A01,screen,practice,1,green cuboid,red,red,yes,blue,no,33.2,
+A01,screen,practice,2,red cylinder,blue,blue,yes,blue,yes,1.46,
+A01,screen,practice,3,blue hexagon,red,red,yes,red,yes,5.5,

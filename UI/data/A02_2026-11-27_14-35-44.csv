@@ -1,0 +1,7 @@
+Participant,Version,Round,Block number,Block,Correct bowl,Hinted bowl,Hint correct,Chosen bowl,Followed hint,Decision time (s),Reading time (s)
+A02,screen,2,1,red cylinder,red,red,yes,red,yes,3.55,40
+A02,screen,2,2,blue hexagon,red,blue,no,blue,yes,1.69,40
+A02,screen,2,3,green cylinder,red,red,yes,blue,no,2.69,40
+A02,screen,2,4,red hexagon,blue,blue,yes,blue,yes,1.34,40
+A02,screen,2,5,blue cuboid,blue,red,no,red,yes,0.78,40
+A02,screen,2,6,blue cylinder,red,red,yes,blue,no,0.5,40

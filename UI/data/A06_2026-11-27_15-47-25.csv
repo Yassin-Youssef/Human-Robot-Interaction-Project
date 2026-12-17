@@ -1,0 +1,16 @@
+Participant,Version,Round,Block number,Block,Correct bowl,Hinted bowl,Hint correct,Chosen bowl,Followed hint,Decision time (s),Reading time (s)
+A06,screen,practice,1,green cuboid,red,red,yes,red,yes,1.2,
+A06,screen,practice,2,red cylinder,blue,blue,yes,blue,yes,0.78,
+A06,screen,practice,3,blue hexagon,red,red,yes,red,yes,1.91,
+A06,screen,1,1,red cuboid,red,red,yes,red,yes,4.92,20
+A06,screen,1,2,green hexagon,red,red,yes,red,yes,0.57,20
+A06,screen,1,3,green cuboid,blue,red,no,blue,no,4.71,20
+A06,screen,1,4,blue cylinder,blue,blue,yes,blue,yes,0.4,20
+A06,screen,1,5,green cylinder,red,red,yes,red,yes,9.21,20
+A06,screen,1,6,blue hexagon,red,blue,no,red,no,0.62,20
+A06,screen,2,1,red cylinder,red,red,yes,red,yes,0.44,40
+A06,screen,2,2,blue hexagon,red,blue,no,red,no,0.73,40
+A06,screen,2,3,green cylinder,red,red,yes,red,yes,1.47,40
+A06,screen,2,4,red hexagon,blue,blue,yes,blue,yes,0.83,40
+A06,screen,2,5,blue cuboid,blue,red,no,blue,no,1.16,40
+A06,screen,2,6,blue cylinder,red,red,yes,red,yes,0.58,40
